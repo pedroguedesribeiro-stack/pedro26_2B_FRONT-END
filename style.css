@@ -1,0 +1,15 @@
+.container1 {
+    display: flex;
+    background-color: orangered;
+    color: blue;
+}
+
+.container2 {
+    display: inline;
+}
+
+.container3 {
+    float: right;
+    background-color: blue;
+    color: orangered;
+}
